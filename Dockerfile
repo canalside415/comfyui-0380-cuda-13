@@ -25,6 +25,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
       rsync \
       nano \
       openssl \
+      openssh-server \
       zstd \
  && rm -rf /var/lib/apt/lists/*
 
@@ -170,7 +171,7 @@ WORKDIR /workspace
 # No SSH server.
 # -------------------------------------------------------------------
 
-EXPOSE 8080 8188 8888 11434
+EXPOSE 22 8080 8188 8888 11434
 
 
 CMD ["/start.sh"]
