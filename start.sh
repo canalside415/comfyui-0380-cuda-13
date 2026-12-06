@@ -65,6 +65,13 @@ filebrowser \
   -d "$FB_DB" \
   > /workspace/logs/filebrowser.log 2>&1 &
 
+# ============================================================
+# SSH daemon (for RunPod "SSH over exposed TCP" / port forwarding)
+# ============================================================
+
+mkdir -p /run/sshd
+/usr/sbin/sshd
+
 
 # ============================================================
 # Ollama
