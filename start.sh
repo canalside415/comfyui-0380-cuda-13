@@ -91,6 +91,9 @@ if command -v ollama >/dev/null 2>&1; then
 
   export OLLAMA_HOST=0.0.0.0:11434
   export OLLAMA_MODELS=/workspace/ollama/models
+  export OLLAMA_KEEP_ALIVE=-1
+  export OLLAMA_NUM_PARALLEL=1
+  export OLLAMA_MAX_QUEUE=1
 
   echo "Starting Ollama..."
 
